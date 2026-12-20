@@ -1,0 +1,10 @@
+node_modules
+dist
+.playwright-mcp
+storybook-static
+cypress/screenshots
+cypress/videos
+.vercel
+.env*
+.DS_Store
+*.log
