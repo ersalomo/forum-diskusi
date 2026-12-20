@@ -2,6 +2,8 @@
 
 Aplikasi React + Redux yang memakai [Dicoding Forum API](https://forum-api.dicoding.dev/v1).
 
+Demo: https://forum-diskusi-sigma.vercel.app
+
 ```bash
 npm install
 npm run dev     # jalankan aplikasi
