@@ -17,6 +17,6 @@ describe('leaderboardsReducer', () => {
 
   it('should return the leaderboards when given RECEIVE_LEADERBOARDS', () => {
     const action = receiveLeaderboardsActionCreator(leaderboards);
-    expect(leaderboardsReducer([], action)).toEqual([]);
+    expect(leaderboardsReducer([], action)).toEqual(leaderboards);
   });
 });
